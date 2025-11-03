@@ -25,3 +25,7 @@ body {
     text-wrap: balance;
   }
 }
+
+html {
+  @apply dark:bg-slate-950 dark:text-white;
+}
